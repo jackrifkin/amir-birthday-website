@@ -91,7 +91,7 @@ function App() {
       <h3>If you don't hire me, then I'm gonna getcha</h3>
       <img style={{marginBottom: '20vh'}} src='amir-scary.png' width={300}/><br/><br/>
       <h3>PLEASE PLEASE PLEASE PLEASE PLEASE PLEASE</h3>
-      <h3 style={{marginBottom: '30vh'}}>Add me on LinkedIn: <a style={{color: 'black'}} href='https://www.linkedin.com/in/amir-elhelw/' target='_blank'>https://www.linkedin.com/in/amir-elhelw/</a></h3>
+      <h3 style={{marginBottom: '30vh', zIndex: 100}}>Add me on LinkedIn: <a style={{position: 'relative', color: 'black'}} href='https://www.linkedin.com/in/amir-elhelw/' target='_blank'>https://www.linkedin.com/in/amir-elhelw/</a></h3>
       <p>© 2025 Amir Elhelw</p>
     </>
   )
